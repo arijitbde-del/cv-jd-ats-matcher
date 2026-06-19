@@ -1,0 +1,51 @@
+{
+  "logistic_regression": {
+    "accuracy": 0.9318181818181818,
+    "precision": 0.9485714285714286,
+    "recall": 0.9485714285714286,
+    "f1": 0.9485714285714286,
+    "roc_auc": 0.9831781701444623
+  },
+  "gradient_boosting": {
+    "accuracy": 0.9242424242424242,
+    "precision": 0.9378531073446328,
+    "recall": 0.9485714285714286,
+    "f1": 0.9431818181818182,
+    "roc_auc": 0.9795826645264848,
+    "confusion_matrix": [
+      [
+        78,
+        11
+      ],
+      [
+        9,
+        166
+      ]
+    ],
+    "feature_importances": {
+      "tfidf_cosine_similarity": 0.01729080982090409,
+      "skill_overlap_ratio": 0.6853737780289442,
+      "years_ratio": 0.08193731965059922,
+      "degree_met": 0.005749843571947807,
+      "bigram_overlap": 0.006417413012151067,
+      "unigram_overlap": 0.010406080397476036,
+      "n_matched_skills": 0.18977753386760304,
+      "n_required_skills": 0.0030472216503745018
+    },
+    "cv_roc_auc_mean": 0.9836690881841877,
+    "cv_roc_auc_std": 0.001984605502948018
+  },
+  "n_train_samples": 1056,
+  "n_test_samples": 264,
+  "feature_columns": [
+    "tfidf_cosine_similarity",
+    "skill_overlap_ratio",
+    "years_ratio",
+    "degree_met",
+    "bigram_overlap",
+    "unigram_overlap",
+    "n_matched_skills",
+    "n_required_skills"
+  ],
+  "trained_at": "2026-06-19 11:22:50"
+}
